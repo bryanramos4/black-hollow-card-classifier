@@ -1,0 +1,181 @@
+Carta,Prediccion,Clase explicada,Variable,Valor,SHAP
+Team Rocket's Honchkrow,Alto,Alto,competitive_frequency,14.0,0.022347265980437382
+Team Rocket's Honchkrow,Alto,Alto,deck_percentage,2.0895522388059704,0.02234726598043738
+Team Rocket's Honchkrow,Alto,Alto,avg_copies,3.0,0.0011139404339606217
+Team Rocket's Honchkrow,Alto,Alto,tournaments,4.0,0.028384135388401222
+Team Rocket's Honchkrow,Alto,Bajo,competitive_frequency,14.0,-0.000323691465413653
+Team Rocket's Honchkrow,Alto,Bajo,deck_percentage,2.0895522388059704,-0.0003236914654136218
+Team Rocket's Honchkrow,Alto,Bajo,avg_copies,3.0,0.026402908720426752
+Team Rocket's Honchkrow,Alto,Bajo,tournaments,4.0,0.0011670963049071476
+Team Rocket's Honchkrow,Alto,Medio,competitive_frequency,14.0,-0.02202357451502386
+Team Rocket's Honchkrow,Alto,Medio,deck_percentage,2.0895522388059704,-0.022023574515023937
+Team Rocket's Honchkrow,Alto,Medio,avg_copies,3.0,-0.027516849154387516
+Team Rocket's Honchkrow,Alto,Medio,tournaments,4.0,-0.029551231693308585
+Gravity Mountain,Medio,Alto,competitive_frequency,93.0,-0.14305478260727056
+Gravity Mountain,Medio,Alto,deck_percentage,13.880597014925373,-0.1430547826072707
+Gravity Mountain,Medio,Alto,avg_copies,1.2604166666666667,-0.0059897815036030755
+Gravity Mountain,Medio,Alto,tournaments,7.0,0.015865935923332162
+Gravity Mountain,Medio,Bajo,competitive_frequency,93.0,0.04871127272998138
+Gravity Mountain,Medio,Bajo,deck_percentage,13.880597014925373,0.04871127272998144
+Gravity Mountain,Medio,Bajo,avg_copies,1.2604166666666667,-0.03668000145596055
+Gravity Mountain,Medio,Bajo,tournaments,7.0,-0.21679438999461953
+Gravity Mountain,Medio,Medio,competitive_frequency,93.0,0.09434350987728932
+Gravity Mountain,Medio,Medio,deck_percentage,13.880597014925373,0.09434350987728937
+Gravity Mountain,Medio,Medio,avg_copies,1.2604166666666667,0.0426697829595641
+Gravity Mountain,Medio,Medio,tournaments,7.0,0.2009284540712876
+Bronzor,Alto,Alto,competitive_frequency,6.0,0.04942342866294111
+Bronzor,Alto,Alto,deck_percentage,0.8955223880597015,0.0494234286629412
+Bronzor,Alto,Alto,avg_copies,1.6666666666666667,0.0002903443912749583
+Bronzor,Alto,Alto,tournaments,3.0,0.008908436087930058
+Bronzor,Alto,Bajo,competitive_frequency,6.0,-0.015024072855292683
+Bronzor,Alto,Bajo,deck_percentage,0.8955223880597015,-0.015024072855292666
+Bronzor,Alto,Bajo,avg_copies,1.6666666666666667,-0.02056953498906457
+Bronzor,Alto,Bajo,tournaments,3.0,0.07137729129015924
+Bronzor,Alto,Medio,competitive_frequency,6.0,-0.03439935580764851
+Bronzor,Alto,Medio,deck_percentage,0.8955223880597015,-0.0343993558076486
+Bronzor,Alto,Medio,avg_copies,1.6666666666666667,0.02027919059778937
+Bronzor,Alto,Medio,tournaments,3.0,-0.08028572737808937
+Unown,Alto,Alto,competitive_frequency,4.0,0.05650211250005799
+Unown,Alto,Alto,deck_percentage,0.5970149253731344,0.056502112500057995
+Unown,Alto,Alto,avg_copies,1.0,-0.0009586865038223591
+Unown,Alto,Alto,tournaments,3.0,0.010633696458911004
+Unown,Alto,Bajo,competitive_frequency,4.0,-0.01774591449441465
+Unown,Alto,Bajo,deck_percentage,0.5970149253731344,-0.017745914494414636
+Unown,Alto,Bajo,avg_copies,1.0,-0.04293453310305712
+Unown,Alto,Bajo,tournaments,3.0,0.06834754700455337
+Unown,Alto,Medio,competitive_frequency,4.0,-0.03875619800564323
+Unown,Alto,Medio,deck_percentage,0.5970149253731344,-0.0387561980056432
+Unown,Alto,Medio,avg_copies,1.0,0.043893219606879384
+Unown,Alto,Medio,tournaments,3.0,-0.07898124346346445
+Fighting Energy,Medio,Alto,competitive_frequency,39.0,-0.056616526495497935
+Fighting Energy,Medio,Alto,deck_percentage,5.820895522388059,-0.056616526495498025
+Fighting Energy,Medio,Alto,avg_copies,2.2564102564102564,0.00021151877684635195
+Fighting Energy,Medio,Alto,tournaments,5.0,0.03494638687914224
+Fighting Energy,Medio,Bajo,competitive_frequency,39.0,0.03376535175877991
+Fighting Energy,Medio,Bajo,deck_percentage,5.820895522388059,0.03376535175877988
+Fighting Energy,Medio,Bajo,avg_copies,2.2564102564102564,-0.0005508301082509451
+Fighting Energy,Medio,Bajo,tournaments,5.0,-0.07575599392692106
+Fighting Energy,Medio,Medio,competitive_frequency,39.0,0.02285117473671805
+Fighting Energy,Medio,Medio,deck_percentage,5.820895522388059,0.02285117473671803
+Fighting Energy,Medio,Medio,avg_copies,2.2564102564102564,0.00033931133140455844
+Fighting Energy,Medio,Medio,tournaments,5.0,0.040809607047778904
+Riolu,Medio,Alto,competitive_frequency,31.0,-0.03386849361979234
+Riolu,Medio,Alto,deck_percentage,4.626865671641791,-0.033868493619792384
+Riolu,Medio,Alto,avg_copies,2.658536585365854,0.003740405479913708
+Riolu,Medio,Alto,tournaments,7.0,0.03539950673417981
+Riolu,Medio,Bajo,competitive_frequency,31.0,0.02172810922554226
+Riolu,Medio,Bajo,deck_percentage,4.626865671641791,0.021728109225542257
+Riolu,Medio,Bajo,avg_copies,2.658536585365854,0.011921474024161754
+Riolu,Medio,Bajo,tournaments,7.0,-0.19550354565660155
+Riolu,Medio,Medio,competitive_frequency,31.0,0.01214038439424997
+Riolu,Medio,Medio,deck_percentage,4.626865671641791,0.012140384394249939
+Riolu,Medio,Medio,avg_copies,2.658536585365854,-0.015661879504075864
+Riolu,Medio,Medio,tournaments,7.0,0.16010403892242148
+Yveltal,Medio,Alto,competitive_frequency,32.0,-0.03735453412682112
+Yveltal,Medio,Alto,deck_percentage,4.776119402985075,-0.0373545341268212
+Yveltal,Medio,Alto,avg_copies,1.0294117647058822,-0.010996286275200409
+Yveltal,Medio,Alto,tournaments,6.0,0.03141837615800923
+Yveltal,Medio,Bajo,competitive_frequency,32.0,0.022758573617887676
+Yveltal,Medio,Bajo,deck_percentage,4.776119402985075,0.022758573617887735
+Yveltal,Medio,Bajo,avg_copies,1.0294117647058822,-0.04116193456177085
+Yveltal,Medio,Bajo,tournaments,6.0,-0.13748470753187683
+Yveltal,Medio,Medio,competitive_frequency,32.0,0.01459596050893329
+Yveltal,Medio,Medio,deck_percentage,4.776119402985075,0.014595960508933328
+Yveltal,Medio,Medio,avg_copies,1.0294117647058822,0.052158220836971136
+Yveltal,Medio,Medio,tournaments,6.0,0.10606633137386774
+Zeraora,Medio,Alto,competitive_frequency,20.0,0.0009577577240046653
+Zeraora,Medio,Alto,deck_percentage,2.985074626865672,0.0009577577240046341
+Zeraora,Medio,Alto,avg_copies,1.0,-0.00855128002243925
+Zeraora,Medio,Alto,tournaments,5.0,0.03497603834715922
+Zeraora,Medio,Bajo,competitive_frequency,20.0,0.01014798167873221
+Zeraora,Medio,Bajo,deck_percentage,2.985074626865672,0.010147981678732237
+Zeraora,Medio,Bajo,avg_copies,1.0,-0.04272924324203798
+Zeraora,Medio,Bajo,tournaments,5.0,-0.07230033289218074
+Zeraora,Medio,Medio,competitive_frequency,20.0,-0.011105739402736625
+Zeraora,Medio,Medio,deck_percentage,2.985074626865672,-0.011105739402736577
+Zeraora,Medio,Medio,avg_copies,1.0,0.051280523264477657
+Zeraora,Medio,Medio,tournaments,5.0,0.037324294545021924
+Black Belt's Training,Medio,Alto,competitive_frequency,75.0,-0.12338328995423085
+Black Belt's Training,Medio,Alto,deck_percentage,11.194029850746269,-0.12338328995423094
+Black Belt's Training,Medio,Alto,avg_copies,1.3417721518987342,-0.0073779009919504104
+Black Belt's Training,Medio,Alto,tournaments,8.0,0.007922884575040454
+Black Belt's Training,Medio,Bajo,competitive_frequency,75.0,0.04215660388822951
+Black Belt's Training,Medio,Bajo,deck_percentage,11.194029850746269,0.04215660388822947
+Black Belt's Training,Medio,Bajo,avg_copies,1.3417721518987342,-0.029407032947960328
+Black Belt's Training,Medio,Bajo,tournaments,8.0,-0.2576629992401153
+Black Belt's Training,Medio,Medio,competitive_frequency,75.0,0.08122668606600153
+Black Belt's Training,Medio,Medio,deck_percentage,11.194029850746269,0.08122668606600161
+Black Belt's Training,Medio,Medio,avg_copies,1.3417721518987342,0.036784933939910815
+Black Belt's Training,Medio,Medio,tournaments,8.0,0.24974011466507492
+Maractus,Bajo,Alto,competitive_frequency,2.0,0.05992497363141356
+Maractus,Bajo,Alto,deck_percentage,0.2985074626865672,0.05992497363141358
+Maractus,Bajo,Alto,avg_copies,1.0,0.0049027763615058575
+Maractus,Bajo,Alto,tournaments,1.0,-0.05116175755391566
+Maractus,Bajo,Bajo,competitive_frequency,2.0,-0.025458478988589925
+Maractus,Bajo,Bajo,deck_percentage,0.2985074626865672,-0.025458478988589894
+Maractus,Bajo,Bajo,avg_copies,1.0,-0.04265885584169864
+Maractus,Bajo,Bajo,tournaments,1.0,0.22269044964867452
+Maractus,Bajo,Medio,competitive_frequency,2.0,-0.03446649464282396
+Maractus,Bajo,Medio,deck_percentage,0.2985074626865672,-0.03446649464282398
+Maractus,Bajo,Medio,avg_copies,1.0,0.03775607948019272
+Maractus,Bajo,Medio,tournaments,1.0,-0.17152869209475896
+Wellspring Mask Ogerpon ex,Medio,Alto,competitive_frequency,50.0,-0.08376291620738222
+Wellspring Mask Ogerpon ex,Medio,Alto,deck_percentage,7.462686567164178,-0.0837629162073822
+Wellspring Mask Ogerpon ex,Medio,Alto,avg_copies,1.14,-0.008595323425264426
+Wellspring Mask Ogerpon ex,Medio,Alto,tournaments,6.0,0.028085445192416014
+Wellspring Mask Ogerpon ex,Medio,Bajo,competitive_frequency,50.0,0.037515017069866555
+Wellspring Mask Ogerpon ex,Medio,Bajo,deck_percentage,7.462686567164178,0.037515017069866555
+Wellspring Mask Ogerpon ex,Medio,Bajo,avg_copies,1.14,-0.04071180408903505
+Wellspring Mask Ogerpon ex,Medio,Bajo,tournaments,6.0,-0.14556611063942893
+Wellspring Mask Ogerpon ex,Medio,Medio,competitive_frequency,50.0,0.046247899137515536
+Wellspring Mask Ogerpon ex,Medio,Medio,deck_percentage,7.462686567164178,0.04624789913751562
+Wellspring Mask Ogerpon ex,Medio,Medio,avg_copies,1.14,0.049307127514299345
+Wellspring Mask Ogerpon ex,Medio,Medio,tournaments,6.0,0.1174806654470129
+Applin,Medio,Alto,competitive_frequency,35.0,-0.045747805273973666
+Applin,Medio,Alto,deck_percentage,5.223880597014925,-0.04574780527397373
+Applin,Medio,Alto,avg_copies,2.1707317073170733,-0.0005292501695214336
+Applin,Medio,Alto,tournaments,6.0,0.037048128609796685
+Applin,Medio,Bajo,competitive_frequency,35.0,0.027035750278997836
+Applin,Medio,Bajo,deck_percentage,5.223880597014925,0.02703575027899785
+Applin,Medio,Bajo,avg_copies,2.1707317073170733,-0.0036902098671030177
+Applin,Medio,Bajo,tournaments,6.0,-0.14132602484243073
+Applin,Medio,Medio,competitive_frequency,35.0,0.018712054994975538
+Applin,Medio,Medio,deck_percentage,5.223880597014925,0.01871205499497548
+Applin,Medio,Medio,avg_copies,2.1707317073170733,0.0042194600366241945
+Applin,Medio,Medio,tournaments,6.0,0.10427789623263387
+Mega Kangaskhan ex,Medio,Alto,competitive_frequency,197.0,-0.17091255868520094
+Mega Kangaskhan ex,Medio,Alto,deck_percentage,29.402985074626866,-0.17091255868520094
+Mega Kangaskhan ex,Medio,Alto,avg_copies,3.5477386934673367,0.00248019155935983
+Mega Kangaskhan ex,Medio,Alto,tournaments,8.0,0.011581081780448237
+Mega Kangaskhan ex,Medio,Bajo,competitive_frequency,197.0,0.04442157050936217
+Mega Kangaskhan ex,Medio,Bajo,deck_percentage,29.402985074626866,0.0444215705093622
+Mega Kangaskhan ex,Medio,Bajo,avg_copies,3.5477386934673367,0.04482388079333298
+Mega Kangaskhan ex,Medio,Bajo,tournaments,8.0,-0.29226763955721496
+Mega Kangaskhan ex,Medio,Medio,competitive_frequency,197.0,0.12649098817583862
+Mega Kangaskhan ex,Medio,Medio,deck_percentage,29.402985074626866,0.1264909881758387
+Mega Kangaskhan ex,Medio,Medio,avg_copies,3.5477386934673367,-0.04730407235269294
+Mega Kangaskhan ex,Medio,Medio,tournaments,8.0,0.2806865577767668
+Deluxe Bomb,Bajo,Alto,competitive_frequency,1.0,0.06352205390101673
+Deluxe Bomb,Bajo,Alto,deck_percentage,0.1492537313432836,0.06352205390101683
+Deluxe Bomb,Bajo,Alto,avg_copies,1.0,0.00495035343776145
+Deluxe Bomb,Bajo,Alto,tournaments,1.0,-0.05136793989682854
+Deluxe Bomb,Bajo,Bajo,competitive_frequency,1.0,-0.027639814450577574
+Deluxe Bomb,Bajo,Bajo,deck_percentage,0.1492537313432836,-0.027639814450577675
+Deluxe Bomb,Bajo,Bajo,avg_copies,1.0,-0.042494939720205155
+Deluxe Bomb,Bajo,Bajo,tournaments,1.0,0.22185517826766485
+Deluxe Bomb,Bajo,Medio,competitive_frequency,1.0,-0.03588223945043896
+Deluxe Bomb,Bajo,Medio,deck_percentage,0.1492537313432836,-0.035882239450438974
+Deluxe Bomb,Bajo,Medio,avg_copies,1.0,0.03754458628244404
+Deluxe Bomb,Bajo,Medio,tournaments,1.0,-0.17048723837083604
+Dusk Ball,Medio,Alto,competitive_frequency,39.0,-0.05617452843378058
+Dusk Ball,Medio,Alto,deck_percentage,5.820895522388059,-0.056174528433780686
+Dusk Ball,Medio,Alto,avg_copies,3.4871794871794872,0.004094506250373477
+Dusk Ball,Medio,Alto,tournaments,5.0,0.03801097122291113
+Dusk Ball,Medio,Bajo,competitive_frequency,39.0,0.035710639535719416
+Dusk Ball,Medio,Bajo,deck_percentage,5.820895522388059,0.035710639535719436
+Dusk Ball,Medio,Bajo,avg_copies,3.4871794871794872,0.04747203415689403
+Dusk Ball,Medio,Bajo,tournaments,5.0,-0.07334464100738747
+Dusk Ball,Medio,Medio,competitive_frequency,39.0,0.020463888898061083
+Dusk Ball,Medio,Medio,deck_percentage,5.820895522388059,0.020463888898061035
+Dusk Ball,Medio,Medio,avg_copies,3.4871794871794872,-0.05156654040726762
+Dusk Ball,Medio,Medio,tournaments,5.0,0.0353336697844763
