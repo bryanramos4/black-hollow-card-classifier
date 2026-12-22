@@ -1,0 +1,96 @@
+{
+  "base": {
+    "accuracy": 0.9136488131466829,
+    "macro_f1": 0.7482590888368099,
+    "balanced": 0.7681540301859774,
+    "pokemon": 53,
+    "pares": 13144
+  },
+  "muestreo": {
+    "80 %": {
+      "macro_f1_media": 0.761817758355212,
+      "macro_f1_sd": 0.00837571413206094,
+      "accuracy_media": 0.9173456290383134,
+      "repeticiones": 3,
+      "pokemon_media": 48.666666666666664
+    },
+    "50 %": {
+      "macro_f1_media": 0.7556042828394052,
+      "macro_f1_sd": 0.002351724841464523,
+      "accuracy_media": 0.9117590914960386,
+      "repeticiones": 3,
+      "pokemon_media": 38.666666666666664
+    }
+  },
+  "ruido": {
+    "2 %": {
+      "macro_f1_media": 0.7480810328565779,
+      "macro_f1_sd": 0.0012935800898039615,
+      "accuracy_media": 0.91379064581733,
+      "repeticiones": 3,
+      "pokemon_media": 53.0,
+      "caida_puntos": 0.017805598023201696
+    },
+    "10 %": {
+      "macro_f1_media": 0.7547104710129524,
+      "macro_f1_sd": 0.006753904798057595,
+      "accuracy_media": 0.9145195285722233,
+      "repeticiones": 3,
+      "pokemon_media": 51.666666666666664,
+      "caida_puntos": -0.6451382176142495
+    }
+  },
+  "limite": {
+    "pares_limite": 828,
+    "pares_resto": 12316,
+    "limite": {
+      "accuracy": 0.5869565217391305,
+      "macro_f1": 0.5284145861847467,
+      "balanced": 0.5373202614379086
+    },
+    "resto": {
+      "accuracy": 0.935612211757064,
+      "macro_f1": 0.7666344121134371,
+      "balanced": 0.7884031519803975
+    },
+    "errores_total": 1135,
+    "errores_de_dos_niveles": 143,
+    "errores_de_dos_niveles_pct_de_pares": 1.0879488740109555,
+    "errores_dentro_de_los_limites_pct": 30.13215859030837
+  },
+  "pocos_datos": {
+    "15 a 30 listas": {
+      "accuracy": 0.9115591397849462,
+      "macro_f1": 0.7462836588320566,
+      "balanced": 0.7584116072492574,
+      "pokemon": 15,
+      "pares": 3720
+    },
+    "31 a 100 listas": {
+      "accuracy": 0.921236559139785,
+      "macro_f1": 0.7671209069836747,
+      "balanced": 0.8006850388162702,
+      "pokemon": 15,
+      "pares": 3720
+    },
+    "más de 100 listas": {
+      "accuracy": 0.9100631136044881,
+      "macro_f1": 0.7377741486435686,
+      "balanced": 0.7574704644893976,
+      "pokemon": 23,
+      "pares": 5704
+    }
+  },
+  "parametros": {
+    "semillas": [
+      1,
+      2,
+      3
+    ],
+    "cortes": [
+      0.1,
+      0.5
+    ],
+    "segundos": 93
+  }
+}

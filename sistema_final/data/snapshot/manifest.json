@@ -1,0 +1,18 @@
+{
+  "fecha_corte": "2026-12-22T17:57:58+00:00",
+  "formato": "Standard",
+  "n_impresiones": 3184,
+  "n_listas": 2824,
+  "n_torneos": 36,
+  "ventana_dias": 75,
+  "marcas_standard": [
+    "H",
+    "I",
+    "J",
+    "K"
+  ],
+  "sha256": {
+    "cards.json": "00ee4d0d57bf267b99fa971e90293be715a6b07b7d099f68d9d60af687b1f912",
+    "decks.json": "9a025d0c59a0e76f52e321f1ab83e39435784430fe89e87330abdbf2cb51e1a4"
+  }
+}
