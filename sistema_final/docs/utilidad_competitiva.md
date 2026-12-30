@@ -31,28 +31,37 @@ resultado y se descartaron (ver ablación).
 
 ## 4. Evaluación
 Validación cruzada de 5 pliegues **agrupada por familia**: el Pokémon de prueba nunca se ve al entrenar. Es el mismo caso
-que un Pokémon sin torneos (Miltank). Intervalos de confianza por remuestreo de Pokémon (1000 repeticiones).
+que un Pokémon sin torneos (Miltank). Intervalos de confianza por remuestreo de líneas evolutivas (1000 repeticiones).
 
-Conjunto: 53 Pokémon · 248 cartas candidatas (las usadas en ≥ 1 % de los mazos) · 13.144 parejas
+Conjunto: 53 líneas evolutivas (con 15 listas o más) · 248 cartas candidatas (las usadas en ≥ 1 % de los mazos) · 13.144 parejas
 (Bajo 11.167 · Medio 996 · Alto 981).
 
-| Modelo | Exactitud | Macro-F1 |
-|---|---|---|
-| Mayoría (siempre "Bajo") | 0,850 | 0,306 |
-| Regla de popularidad (cortes 10 % / 50 % sobre `g_otros`) | 0,784 | 0,522 |
-| Regresión Logística | 0,654 | 0,470 |
-| Gradient Boosting | 0,812 | 0,614 |
-| HistGradientBoosting (equivalente de scikit-learn a LightGBM) | 0,868 | 0,686 |
-| **Random Forest (modelo final)** | **0,914** | **0,748** (IC 95 %: 0,726 – 0,769) |
+Corrida final en Google Colab (Python 3.13.18, numpy 2.4.6, scikit-learn 1.6.1, xgboost 3.4.1, lightgbm 4.6.0, shap 0.54.1; semilla 42).
+Exactitud y Macro-F1 son la media de los cinco pliegues (± desviación estándar).
 
-Random Forest por clase: Bajo F1 0,967 · Medio F1 0,554 · Alto F1 0,724.
+| Modelo | Exactitud | Macro-F1 | IC 95 % del Macro-F1 |
+|---|---|---|---|
+| Mayoría (siempre "Bajo") | 0,849 ± 0,012 | 0,306 ± 0,002 | 0,304 – 0,308 |
+| Regla de popularidad (cortes 10 % / 50 % sobre `g_otros`) | 0,784 ± 0,010 | 0,522 ± 0,014 | 0,503 – 0,542 |
+| Regresión Logística | 0,653 ± 0,030 | 0,470 ± 0,012 | 0,456 – 0,484 |
+| Gradient Boosting | 0,813 ± 0,007 | 0,615 ± 0,005 | 0,601 – 0,630 |
+| XGBoost | 0,818 ± 0,010 | 0,629 ± 0,011 | 0,612 – 0,646 |
+| HistGradientBoosting | 0,862 ± 0,019 | 0,669 ± 0,019 | 0,647 – 0,689 |
+| LightGBM | 0,880 ± 0,016 | 0,693 ± 0,026 | 0,670 – 0,714 |
+| **Random Forest (modelo final)** | **0,914 ± 0,014** | **0,748 ± 0,027** | **0,726 – 0,769** |
+
+Los resultados completos de esta corrida están en `resultados_colab/utilidad/` (`comparacion_ampliada.json`, `metricas_utilidad.json`).
+Regla de decisión: se mantiene el Random Forest salvo que otro modelo lo supere por más de 0,02 de Macro-F1 (el mejor competidor, LightGBM, queda 0,055 por debajo).
+
+Random Forest por clase (precisión / exhaustividad / F1): Bajo 0,977 / 0,956 / 0,966 · Medio 0,500 / 0,613 / 0,551 · Alto 0,722 / 0,732 / 0,727.
+Regla de popularidad por clase: Bajo 0,913 / 0,860 / 0,886 · Medio 0,170 / 0,366 / 0,232 · Alto 0,688 / 0,332 / 0,448.
 Matriz de confusión (filas = real, columnas = predicho; Bajo/Medio/Alto):
-`[[10677, 402, 88], [187, 616, 193], [55, 210, 716]]`.
+`[[10677, 404, 86], [194, 611, 191], [57, 206, 718]]`.
 
 La exactitud sola engaña: con 85 % de cartas "Bajo", responder siempre "Bajo" ya da 0,85. Por eso la métrica principal es
 Macro-F1, que pesa igual las tres clases.
 
-### Ablación (HistGradientBoosting, 3 semillas de validación)
+### Ablación (HistGradientBoosting, 3 semillas de validación; hecha en el entorno de desarrollo previo a la corrida final)
 | Atributos | Macro-F1 |
 |---|---|
 | Todos (incl. vecinos y atributos del Pokémon) | 0,622 |
@@ -65,7 +74,7 @@ Macro-F1, que pesa igual las tres clases.
 requisitos del texto cumplidos 0,02 · conflicto de tipo 0,02.
 
 ## 5. Limitaciones (para la defensa)
-- Solo 53 Pokémon de ejemplo; el Macro-F1 puede cambiar con otro snapshot.
+- Solo 53 líneas evolutivas de ejemplo (el 8,2 % de las 646 líneas del snapshot); el Macro-F1 puede cambiar con otro snapshot.
 - **La mayor parte de la señal es la popularidad general de la carta.** Para un Pokémon sin torneos (Miltank) las cartas
   "Altas" son las que casi todos los mazos llevan (Boss's Orders, Ultra Ball…), no cartas probadas con ese Pokémon.
   La web lo indica: "Este Pokémon no tiene mazos de torneo: la calificación es una estimación".
@@ -74,8 +83,7 @@ requisitos del texto cumplidos 0,02 · conflicto de tipo 0,02.
   optimistas. No se hizo validación anidada.
 - Las etiquetas reflejan frecuencia de uso en torneos del periodo del snapshot, no el valor "universal" de una carta;
   cambian con el metajuego (hay que reentrenar con un snapshot nuevo).
-- XGBoost y LightGBM no estaban instalados en el entorno de desarrollo; se usó HistGradientBoosting como alternativa.
-  SHAP tampoco estaba disponible: se reporta importancia por permutación.
+- La importancia por permutación y los valores SHAP provienen de la corrida final en Colab (`resultados_colab/utilidad/shap_alto.png`).
 
 ## 6. Reproducir
 ```python
