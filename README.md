@@ -4,7 +4,7 @@
 
 Proyecto de titulación de la Maestría en Inteligencia Artificial Aplicada (UDLA). Autor: Bryan Alexander Ramos Panchi.
 
-Aplicación en línea: https://black-hollow-card-classifier-pvzm3rbcpw28pinwfgkmwk.streamlit.app
+Aplicación en línea: https://blackhollow-cards.streamlit.app/
 
 ## Qué hace
 
